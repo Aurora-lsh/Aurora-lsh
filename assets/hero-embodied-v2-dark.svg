@@ -152,7 +152,7 @@
 
       <!-- Editorial Bilingual Tagline -->
       <text x="0" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" fill="#E2E8F0" letter-spacing="0.4">
-        探索嵌入式硬件、人工智能与具身智能的交叉边界
+        嵌入式 × AI × 具身智能 · 探索硅基智能走向物理世界
       </text>
       <text x="0" y="135" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" letter-spacing="0.3">
         Embedded Systems · sEMG &amp; Vision · Embodied Control · Agent Tools
