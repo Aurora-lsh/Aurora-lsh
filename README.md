@@ -95,13 +95,19 @@
 </div>
 
 <p align="center">
-  <a href="mailto:lsheng0620@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-cn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-cn-light.svg"><img alt="谷歌邮箱: lsheng0620@gmail.com" src="./assets/contact-gmail-cn-dark.svg" width="48.5%"></picture></a>&nbsp;
-  <a href="mailto:ls040620@163.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-light.svg"><img alt="网易邮箱: ls040620@163.com" src="./assets/contact-163-cn-dark.svg" width="48.5%"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-cn-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-cn-v2-light.svg"><img alt="谷歌邮箱: lsheng0620@gmail.com" src="./assets/contact-gmail-cn-v2-dark.svg" width="48.5%"></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-v2-light.svg"><img alt="网易邮箱: ls040620@163.com" src="./assets/contact-163-cn-v2-dark.svg" width="48.5%"></picture>
 </p>
 
-<p align="center">
-  <sub><code>lsheng0620@gmail.com</code> &nbsp;·&nbsp; <code>ls040620@163.com</code></sub>
-</p>
+<sub>点击右侧图标一键复制邮箱：</sub>
+
+```text
+lsheng0620@gmail.com
+```
+
+```text
+ls040620@163.com
+```
 
 <br/>
 
