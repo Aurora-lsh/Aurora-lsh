@@ -2,9 +2,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-lsheng-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-lsheng-light.svg">
-    <img alt="lsheng (@Aurora-lsh) — Embedded × AI Builder" src="./assets/hero-lsheng-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-midnight-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-midnight-light.svg">
+    <img alt="lsheng (@Aurora-lsh) — Embedded × AI Builder" src="./assets/hero-midnight-dark.svg" width="100%">
   </picture>
 </div>
 
