@@ -2,9 +2,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-cn-v2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-cn-v2-light.svg">
-    <img alt="lsheng (@Aurora-lsh) — EMBEDDED × AI × EMBODIED · 探索硅基智能走向物理世界" src="./assets/hero-cn-v2-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-cn-v3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-cn-v3-light.svg">
+    <img alt="lsheng (@Aurora-lsh) — EMBEDDED × AI × EMBODIED · 探索硅基智能走向物理世界" src="./assets/hero-cn-v3-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -69,6 +69,18 @@
 <p align="center">
   <a href="https://github.com/Aurora-lsh/KnowledgeFlow-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-knowledgeflow-cn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-knowledgeflow-cn-light.svg"><img alt="KnowledgeFlow-skill" src="./assets/card-knowledgeflow-cn-dark.svg" width="100%"></picture></a>
 </p>
+
+<br/>
+
+<!-- ==================== AURORA CONTRIBUTION SNAKE ==================== -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-light.svg">
+    <img alt="Aurora 极光贡献动态图" src="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-dark.svg" width="100%">
+  </picture>
+</div>
 
 <br/>
 

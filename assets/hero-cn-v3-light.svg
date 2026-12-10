@@ -74,7 +74,7 @@
     <!-- Clean Left Typography (No Clutter English Subline) -->
     <g transform="translate(46, 42)">
       <circle cx="5" cy="6" r="3.5" fill="#059669" class="dot-pulse"/>
-      <text x="18" y="10.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="0.6"><tspan fill="#334155">嵌入式 × AI × 具身智能</tspan><tspan dx="10" fill="#CBD5E1">/</tspan><tspan dx="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">@Aurora-lsh</tspan></text>
+      <text x="18" y="10.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="0.6"><tspan fill="#334155">持续构建中</tspan><tspan dx="10" fill="#CBD5E1">/</tspan><tspan dx="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">@Aurora-lsh</tspan></text>
 
       <text x="0" y="80" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">
         <tspan fill="url(#hc-title-light)">lsheng</tspan><tspan fill="#059669">.</tspan>
