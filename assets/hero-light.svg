@@ -64,17 +64,19 @@
       <path d="M 32 182 C 98 176, 108 98, 166 104 C 214 109, 232 162, 278 148" stroke="#059669" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
       <path d="M 48 64 C 102 44, 134 152, 198 148 C 236 146, 254 88, 284 74" stroke="#4F46E5" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
 
-      <g class="float-slow" transform="translate(46, 98)">
-        <rect x="0" y="0" width="36" height="36" rx="8" fill="#F8FAFC" stroke="#059669" stroke-width="1.3"/>
-        <rect x="10" y="10" width="16" height="16" rx="3" fill="#ECFDF5" stroke="#0891B2" stroke-width="1"/>
-        <line x1="12" y1="-5" x2="12" y2="0" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="24" y1="-5" x2="24" y2="0" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="12" y1="36" x2="12" y2="41" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="24" y1="36" x2="24" y2="41" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="-5" y1="12" x2="0" y2="12" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="-5" y1="24" x2="0" y2="24" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="36" y1="12" x2="41" y2="12" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
-        <line x1="36" y1="24" x2="41" y2="24" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+      <g transform="translate(46, 98)">
+        <g class="float-slow">
+          <rect x="0" y="0" width="36" height="36" rx="8" fill="#F8FAFC" stroke="#059669" stroke-width="1.3"/>
+          <rect x="10" y="10" width="16" height="16" rx="3" fill="#ECFDF5" stroke="#0891B2" stroke-width="1"/>
+          <line x1="12" y1="-5" x2="12" y2="0" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="24" y1="-5" x2="24" y2="0" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="12" y1="36" x2="12" y2="41" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="24" y1="36" x2="24" y2="41" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="-5" y1="12" x2="0" y2="12" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="-5" y1="24" x2="0" y2="24" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="36" y1="12" x2="41" y2="12" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+          <line x1="36" y1="24" x2="41" y2="24" stroke="#059669" stroke-width="1.3" stroke-linecap="round"/>
+        </g>
       </g>
 
       <circle cx="152" cy="112" r="10" fill="#FFFFFF" stroke="url(#aurora-ribbon-light)" stroke-width="2"/>
