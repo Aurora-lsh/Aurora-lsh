@@ -64,33 +64,13 @@
 
 <br/>
 
-<!-- ==================== 04 · TECH ARCHITECTURE ==================== -->
+<!-- ==================== 04 · GET IN TOUCH ==================== -->
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg?v=3">
-    <img alt="04 · Tech Architecture" src="./assets/sec-stack-dark.svg?v=3" width="100%">
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg?v=3">
-    <img alt="Tech Stack Matrix" src="./assets/tech-stack-dark.svg?v=3" width="100%">
-  </picture>
-</div>
-
-<br/>
-
-<!-- ==================== 05 · GET IN TOUCH ==================== -->
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-contact-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-contact-light.svg?v=3">
-    <img alt="05 · Get in Touch" src="./assets/sec-contact-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-contact-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-contact-light.svg?v=4">
+    <img alt="04 · Get in Touch" src="./assets/sec-contact-dark.svg?v=4" width="100%">
   </picture>
 </div>
 
