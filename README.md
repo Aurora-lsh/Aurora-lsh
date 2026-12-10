@@ -29,7 +29,7 @@
 </div>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/MoodPaws"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moodpaws-wide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-moodpaws-wide-light.svg"><img alt="MoodPaws" src="./assets/card-moodpaws-wide-dark.svg" width="100%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/MoodPaws"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moodpaws-showcase-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-moodpaws-showcase-light.svg"><img alt="MoodPaws — 基于多模态情绪转义的智能宠物寄养屋" src="./assets/card-moodpaws-showcase-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -99,7 +99,7 @@
 
 | 分类 | 仓库 | 定位与简介 | 主要技术 |
 | :--- | :--- | :--- | :--- |
-| **完整项目** | [`MoodPaws`](https://github.com/Aurora-lsh/MoodPaws) | 基于多模态情绪转义的宠物寄养屋 | `JavaScript` `Multimodal` |
+| **完整项目** | [`MoodPaws`](https://github.com/Aurora-lsh/MoodPaws) | 基于多模态情绪转义的智能宠物寄养屋（YOLO-pose · CRNN · LSTM · 云边端） | `JavaScript` `AIoT` |
 | **完整项目** | [`xiaozhi-esp32`](https://github.com/Aurora-lsh/xiaozhi-esp32) | ESP32 AI 语音助手端侧硬件固件 | `C++` `ESP32` |
 | **完整项目** | [`xiaozhi-esp32-server`](https://github.com/Aurora-lsh/xiaozhi-esp32-server) | xiaozhi-esp32 配套端云后端服务 | `JavaScript` `AIoT` |
 | **技术类** | [`CNN-Face-Recognition`](https://github.com/Aurora-lsh/CNN-Face-Recognition) | 基于 PyTorch 与 ResNet18 的 32 分类明星人脸识别 | `Python` `PyTorch` |
