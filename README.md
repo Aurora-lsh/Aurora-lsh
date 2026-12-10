@@ -2,9 +2,17 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-aurora-silk-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-aurora-silk-light.svg">
-    <img alt="lsheng (@Aurora-lsh) — Embedded × AI Builder" src="./assets/hero-aurora-silk-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-embodied-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-embodied-light.svg">
+    <img alt="lsheng (@Aurora-lsh) — Embedded × AI × Embodied" src="./assets/hero-embodied-dark.svg" width="100%">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/now-status-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/now-status-light.svg">
+    <img alt="Now — 肌电手环嵌入式控制系统 (sEMG → Hand Pose → Dexterous Hand)" src="./assets/now-status-dark.svg" width="100%">
   </picture>
 </div>
 

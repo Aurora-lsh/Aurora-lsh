@@ -143,7 +143,7 @@
     <g transform="translate(46, 40)">
       <!-- Minimal Glowing Eyebrow -->
       <circle cx="5" cy="6" r="3.5" fill="#34D399" class="dot-pulse"/>
-      <text x="18" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4"><tspan fill="#94A3B8">EMBEDDED × AI</tspan><tspan dx="10" fill="#334155">/</tspan><tspan dx="10" fill="#64748B">@AURORA-LSH</tspan></text>
+      <text x="18" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.4"><tspan fill="#94A3B8">EMBEDDED × AI × EMBODIED</tspan><tspan dx="10" fill="#334155">/</tspan><tspan dx="10" fill="#64748B">@AURORA-LSH</tspan></text>
 
       <!-- Hero Display Wordmark -->
       <text x="0" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6">
@@ -152,10 +152,10 @@
 
       <!-- Editorial Bilingual Tagline -->
       <text x="0" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="400" fill="#E2E8F0" letter-spacing="0.4">
-        探索嵌入式硬件与人工智能的交叉边界
+        探索嵌入式硬件、人工智能与具身智能的交叉边界
       </text>
       <text x="0" y="135" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" letter-spacing="0.3">
-        Full-Stack AIoT Systems · Deep Learning Vision · Agent Tools
+        Embedded Systems · sEMG &amp; Vision · Embodied Control · Agent Tools
       </text>
     </g>
 
