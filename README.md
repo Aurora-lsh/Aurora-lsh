@@ -99,15 +99,24 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-v2-light.svg"><img alt="网易邮箱: ls040620@163.com" src="./assets/contact-163-cn-v2-dark.svg" width="48.5%"></picture>
 </p>
 
-<sub>点击右侧图标一键复制邮箱：</sub>
+<table>
+<tr>
+<td width="50%">
 
 ```text
 lsheng0620@gmail.com
 ```
 
+</td>
+<td width="50%">
+
 ```text
 ls040620@163.com
 ```
+
+</td>
+</tr>
+</table>
 
 <br/>
 
