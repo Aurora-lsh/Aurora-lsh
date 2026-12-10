@@ -4,9 +4,9 @@
       <stop offset="0%" stop-color="#0B101B"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <linearGradient id="aurora-text-dark" x1="0" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="aurora-text-dark" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="48%" stop-color="#38BDF8"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#818CF8"/>
     </linearGradient>
     <linearGradient id="aurora-ribbon-dark" x1="480" y1="20" x2="840" y2="230" gradientUnits="userSpaceOnUse">
@@ -54,7 +54,7 @@
     <rect x="0" y="0" width="860" height="256" fill="url(#glow-b-dark)"/>
     <rect x="0" y="0" width="860" height="2.5" fill="url(#aurora-text-dark)"/>
 
-    <!-- Right-side Abstract Artwork: Silicon + Neural Constellation -->
+    <!-- Right-side Abstract Artwork -->
     <g transform="translate(556, 16)">
       <circle cx="152" cy="112" r="96" stroke="#334155" stroke-width="1" stroke-dasharray="3 6" opacity="0.65"/>
       <circle cx="152" cy="112" r="64" stroke="#334155" stroke-width="1" opacity="0.55"/>
@@ -67,7 +67,7 @@
       <g transform="translate(46, 98)">
         <g class="float-slow">
           <rect x="0" y="0" width="36" height="36" rx="8" fill="#131C2E" stroke="#34D399" stroke-width="1.3"/>
-          <rect x="10" y="10" width="16" height="16" rx="3" fill="#0D2926" stroke="#22D3EE" stroke-width="1"/>
+          <rect x="10" y="10" width="16" height="16" rx="3" fill="#0D2926" stroke="#38BDF8" stroke-width="1"/>
           <line x1="12" y1="-5" x2="12" y2="0" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
           <line x1="24" y1="-5" x2="24" y2="0" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
           <line x1="12" y1="36" x2="12" y2="41" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
@@ -92,7 +92,7 @@
       </g>
 
       <text x="20" y="206" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">EDGE · SILICON</text>
-      <text x="190" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">AGENT · VISION</text>
+      <text x="190" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">AI · SYSTEMS</text>
     </g>
 
     <!-- Left Content Column -->
@@ -101,30 +101,31 @@
       <circle cx="16" cy="13" r="4" fill="#34D399" class="pulse"/>
       <text x="29" y="16.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="1">EMBEDDED × AI BUILDER</text>
 
-      <text x="0" y="82" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">
-        <tspan fill="url(#aurora-text-dark)">Aurora</tspan><tspan fill="#F1F5F9">-lsh</tspan>
-      </text>
+      <!-- Display Name: lsheng + subtle @Aurora-lsh handle -->
+      <text x="0" y="82" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="46" font-weight="800" letter-spacing="-1.2" fill="url(#aurora-text-dark)">lsheng</text>
+      <rect x="168" y="54" width="108" height="24" rx="12" fill="#121B2E" stroke="#24344F" stroke-width="1"/>
+      <text x="222" y="69.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#64748B">@Aurora-lsh</text>
 
       <text x="0" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#94A3B8">
         探索嵌入式硬件与人工智能的交叉边界
       </text>
       <text x="0" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" letter-spacing="0.4">
-        Embedded AIoT · AI Agent Applications · Computer Vision
+        Full-Stack AIoT Projects · Deep Learning · Agent Tools
       </text>
 
-      <!-- Domain Focus Chips -->
+      <!-- Category Navigation Chips -->
       <g transform="translate(0, 160)">
-        <rect x="0" y="0" width="146" height="28" rx="8" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
+        <rect x="0" y="0" width="136" height="28" rx="8" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
         <circle cx="14" cy="14" r="3.2" fill="#34D399"/>
-        <text x="24" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#5EEAD4">Embedded · ESP32</text>
+        <text x="24" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#5EEAD4">Full Projects</text>
 
-        <rect x="156" y="0" width="140" height="28" rx="8" fill="#181E3B" stroke="#2E3A70" stroke-width="1"/>
-        <circle cx="170" cy="14" r="3.2" fill="#818CF8"/>
-        <text x="180" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#A5B4FC">AI Agent · Apps</text>
+        <rect x="146" y="0" width="152" height="28" rx="8" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
+        <circle cx="160" cy="14" r="3.2" fill="#A78BFA"/>
+        <text x="170" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#C4B5FD">Tech &amp; Vision</text>
 
-        <rect x="306" y="0" width="146" height="28" rx="8" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
-        <circle cx="320" cy="14" r="3.2" fill="#A78BFA"/>
-        <text x="330" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#C4B5FD">PyTorch · Vision</text>
+        <rect x="308" y="0" width="144" height="28" rx="8" fill="#181E3B" stroke="#2E3A70" stroke-width="1"/>
+        <circle cx="322" cy="14" r="3.2" fill="#818CF8"/>
+        <text x="332" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#A5B4FC">Tools &amp; Skills</text>
       </g>
     </g>
   </g>

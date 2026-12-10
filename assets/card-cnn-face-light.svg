@@ -29,7 +29,7 @@
     </g>
 
     <rect x="280" y="23" width="118" height="22" rx="11" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
-    <text x="339" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6D28D9" letter-spacing="0.6">VISION · PYTORCH</text>
+    <text x="339" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6D28D9" letter-spacing="0.6">PYTORCH · VISION</text>
 
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#0F172A" letter-spacing="-0.2">CNN-Face-Recognition</text>
 

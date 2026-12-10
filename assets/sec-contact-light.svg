@@ -11,7 +11,7 @@
   <text x="17" y="25.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#047857">05</text>
 
   <text x="46" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="700" fill="#0F172A" letter-spacing="0.6">GET IN TOUCH</text>
-  <text x="46" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">欢迎交流嵌入式、AI Agent 与视觉项目合作</text>
+  <text x="46" y="45" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">欢迎交流嵌入式、AI 应用与开源项目合作</text>
 
   <rect x="754" y="12" width="106" height="24" rx="12" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
   <circle cx="769" cy="24" r="3" fill="#059669"/>

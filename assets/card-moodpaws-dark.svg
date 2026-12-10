@@ -1,51 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="156" viewBox="0 0 860 156" fill="none">
   <defs>
-    <linearGradient id="cbg-mp-dark" x1="0" y1="0" x2="420" y2="172" gradientUnits="userSpaceOnUse">
+    <linearGradient id="wbg-mp-dark" x1="0" y1="0" x2="860" y2="156" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0E1420"/>
       <stop offset="100%" stop-color="#131C2E"/>
     </linearGradient>
-    <linearGradient id="caccent-mp-dark" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#818CF8"/>
-      <stop offset="65%" stop-color="#38BDF8"/>
+    <linearGradient id="wacc-mp-dark" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="cglow-mp-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 16) rotate(135) scale(140 85)">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    <radialGradient id="wglow-mp-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 32) rotate(145) scale(250 110)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="cclip-mp-dark">
-      <rect x="0.5" y="0.5" width="419" height="171" rx="14"/>
+    <clipPath id="wclip-mp-dark">
+      <rect x="0.5" y="0.5" width="859" height="155" rx="14"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cclip-mp-dark)">
-    <rect x="0" y="0" width="420" height="172" fill="url(#cbg-mp-dark)"/>
-    <rect x="0" y="0" width="420" height="172" fill="url(#cglow-mp-dark)"/>
-    <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-mp-dark)"/>
+  <g clip-path="url(#wclip-mp-dark)">
+    <rect x="0" y="0" width="860" height="156" fill="url(#wbg-mp-dark)"/>
+    <rect x="0" y="0" width="860" height="156" fill="url(#wglow-mp-dark)"/>
+    <rect x="0" y="0" width="860" height="2.4" fill="url(#wacc-mp-dark)"/>
 
-    <g transform="translate(22, 20)">
-      <rect x="0" y="0" width="30" height="30" rx="8" fill="#181E3B" stroke="#2E3A70" stroke-width="1"/>
-      <circle cx='15' cy='18' r='4.2' stroke='#38BDF8' stroke-width='1.5'/><circle cx='9.5' cy='12.5' r='1.8' fill='#818CF8'/><circle cx='13.2' cy='9.5' r='1.8' fill='#38BDF8'/><circle cx='17.2' cy='9.5' r='1.8' fill='#38BDF8'/><circle cx='20.5' cy='12.5' r='1.8' fill='#818CF8'/>
+    <!-- Left Content Area -->
+    <g transform="translate(24, 20)">
+      <rect x="0" y="0" width="32" height="32" rx="9" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
+      <g transform="translate(1, 1)"><circle cx='15' cy='18' r='4.2' stroke='#38BDF8' stroke-width='1.5'/><circle cx='9.5' cy='12.5' r='1.8' fill='#34D399'/><circle cx='13.2' cy='9.5' r='1.8' fill='#38BDF8'/><circle cx='17.2' cy='9.5' r='1.8' fill='#38BDF8'/><circle cx='20.5' cy='12.5' r='1.8' fill='#34D399'/></g>
+
+      <rect x="44" y="5" width="178" height="22" rx="11" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
+      <text x="133" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5EEAD4" letter-spacing="0.6">FEATURED · MULTIMODAL APP</text>
     </g>
 
-    <rect x="286" y="23" width="112" height="22" rx="11" fill="#181E3B" stroke="#2E3A70" stroke-width="1"/>
-    <text x="342" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#A5B4FC" letter-spacing="0.6">MULTIMODAL APP</text>
+    <text x="24" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="800" fill="#F1F5F9" letter-spacing="-0.3">MoodPaws</text>
+    <text x="24" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#94A3B8">基于多模态情绪转义的宠物寄养屋应用</text>
+    <text x="24" y="119" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#64748B">融合情绪理解、交互反馈与温暖场景体验的端到端创意产品</text>
 
-    <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" letter-spacing="-0.2">MoodPaws</text>
-
-    <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">基于多模态情绪转义的宠物寄养屋应用</text>
-    <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">结合情绪识别、创意交互与温暖视觉的 AI 作品</text>
-
-    <line x1="22" y1="130" x2="398" y2="130" stroke="#1E293B" stroke-width="1"/>
-
-    <circle cx="28" cy="149" r="4" fill="#F1E05A"/>
-    <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8">JavaScript</text>
-
-    <text x="128" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Multimodal App</text>
+    <!-- Bottom Left Metadata -->
+    <circle cx="30" cy="135" r="4" fill="#F1E05A"/>
+    <text x="41" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8">JavaScript</text>
+    <text x="138" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Full-Stack · Multimodal Product</text>
     
 
-    <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#818CF8">↗</text>
+    <!-- Right Subtle Feature Panel -->
+    <line x1="556" y1="22" x2="556" y2="134" stroke="#1E293B" stroke-width="1"/>
+    <g transform="translate(576, 24)">
+      <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#64748B" letter-spacing="1.1">HIGHLIGHTS</text>
+
+      <rect x="0" y="22" width="244" height="24" rx="7" fill="#121B2E" stroke="#24344F" stroke-width="1"/>
+      <circle cx="13" cy="34" r="2.8" fill="#34D399"/>
+      <text x="24" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#CBD5E1">多模态情绪理解与转义交互</text>
+
+      <rect x="0" y="52" width="244" height="24" rx="7" fill="#121B2E" stroke="#24344F" stroke-width="1"/>
+      <circle cx="13" cy="64" r="2.8" fill="#38BDF8"/>
+      <text x="24" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#CBD5E1">沉浸式宠物寄养屋场景设计</text>
+
+      <rect x="0" y="82" width="244" height="24" rx="7" fill="#121B2E" stroke="#24344F" stroke-width="1"/>
+      <circle cx="13" cy="94" r="2.8" fill="#34D399"/>
+      <text x="24" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#CBD5E1">面向真实用户的完整应用闭环</text>
+    </g>
+
+    <text x="842" y="140" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#34D399">↗</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="419" height="171" rx="14" stroke="#233047" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="155" rx="14" stroke="#233047" stroke-width="1"/>
 </svg>

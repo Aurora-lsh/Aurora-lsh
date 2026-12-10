@@ -1,53 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="156" viewBox="0 0 860 156" fill="none">
   <defs>
-    <linearGradient id="cbg-kf-light" x1="0" y1="0" x2="420" y2="172" gradientUnits="userSpaceOnUse">
+    <linearGradient id="wbg-kf-light" x1="0" y1="0" x2="860" y2="156" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
       <stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
-    <linearGradient id="caccent-kf-light" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="wacc-kf-light" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#4F46E5"/>
-      <stop offset="65%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="cglow-kf-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 16) rotate(135) scale(140 85)">
+    <radialGradient id="wglow-kf-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 32) rotate(145) scale(250 110)">
       <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="cclip-kf-light">
-      <rect x="0.5" y="0.5" width="419" height="171" rx="14"/>
+    <clipPath id="wclip-kf-light">
+      <rect x="0.5" y="0.5" width="859" height="155" rx="14"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#cclip-kf-light)">
-    <rect x="0" y="0" width="420" height="172" fill="url(#cbg-kf-light)"/>
-    <rect x="0" y="0" width="420" height="172" fill="url(#cglow-kf-light)"/>
-    <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-kf-light)"/>
+  <g clip-path="url(#wclip-kf-light)">
+    <rect x="0" y="0" width="860" height="156" fill="url(#wbg-kf-light)"/>
+    <rect x="0" y="0" width="860" height="156" fill="url(#wglow-kf-light)"/>
+    <rect x="0" y="0" width="860" height="2.4" fill="url(#wacc-kf-light)"/>
 
-    <g transform="translate(22, 20)">
-      <rect x="0" y="0" width="30" height="30" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
-      <path d='M15 6 L17.2 12.8 L24 15 L17.2 17.2 L15 24 L12.8 17.2 L6 15 L12.8 12.8 Z' stroke='#4F46E5' stroke-width='1.5' stroke-linejoin='round'/>
+    <!-- Left Content Area -->
+    <g transform="translate(24, 20)">
+      <rect x="0" y="0" width="32" height="32" rx="9" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+      <g transform="translate(1, 1)"><path d='M15 6 L17.2 12.8 L24 15 L17.2 17.2 L15 24 L12.8 17.2 L6 15 L12.8 12.8 Z' stroke='#4F46E5' stroke-width='1.5' stroke-linejoin='round'/></g>
+
+      <rect x="44" y="5" width="204" height="22" rx="11" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+      <text x="146" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#4338CA" letter-spacing="0.6">AGENT SKILL · NOTION WORKFLOW</text>
     </g>
 
-    <rect x="302" y="23" width="96" height="22" rx="11" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
-    <text x="350" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#4338CA" letter-spacing="0.6">AGENT SKILL</text>
+    <text x="24" y="76" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="800" fill="#0F172A" letter-spacing="-0.3">KnowledgeFlow-skill</text>
+    <text x="24" y="100" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">将 PPT / PDF / Word 等学习资料自动整理成 Notion 结构化学习文档</text>
+    <text x="24" y="119" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#64748B">按知识点跨来源融合、自适应讲解深度，确定性更新自动保存，歧义交由人工审核</text>
 
-    <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#0F172A" letter-spacing="-0.2">KnowledgeFlow-skill</text>
+    <!-- Bottom Left Metadata -->
+    <circle cx="30" cy="135" r="4" fill="#818CF8"/>
+    <text x="41" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#475569">AI Skill</text>
+    <text x="138" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Knowledge Automation · Notion</text>
+        <text x="536" y="139" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#D97706">★ 2</text>
 
-    <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">PPT / PDF / Word 多源学习资料自动整理技能</text>
-    <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">按知识点融合深度讲解并确定性同步至 Notion</text>
+    <!-- Right Subtle Feature Panel -->
+    <line x1="556" y1="22" x2="556" y2="134" stroke="#E2E8F0" stroke-width="1"/>
+    <g transform="translate(576, 24)">
+      <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#64748B" letter-spacing="1.1">HIGHLIGHTS</text>
 
-    <line x1="22" y1="130" x2="398" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+      <rect x="0" y="22" width="244" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="13" cy="34" r="2.8" fill="#4F46E5"/>
+      <text x="24" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">PPT / PDF / Word 多源资料融合</text>
 
-    <circle cx="28" cy="149" r="4" fill="#818CF8"/>
-    <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#475569">AI Skill</text>
+      <rect x="0" y="52" width="244" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="13" cy="64" r="2.8" fill="#0891B2"/>
+      <text x="24" y="68" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">自适应讲解深度与结构化沉淀</text>
 
-    <text x="128" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Notion Workflow</text>
-      <g transform="translate(372, 138)">
-    <text x="0" y="15" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#D97706">★ 2</text>
+      <rect x="0" y="82" width="244" height="24" rx="7" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+      <circle cx="13" cy="94" r="2.8" fill="#4F46E5"/>
+      <text x="24" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#334155">确定性写入 Notion + 冲突审核</text>
+    </g>
+
+    <text x="842" y="140" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#4F46E5">↗</text>
   </g>
 
-    <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#4F46E5">↗</text>
-  </g>
-
-  <rect x="0.5" y="0.5" width="419" height="171" rx="14" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="155" rx="14" stroke="#E2E8F0" stroke-width="1"/>
 </svg>
