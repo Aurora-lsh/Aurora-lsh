@@ -72,13 +72,13 @@
 
 <br/>
 
-<!-- ==================== AURORA CONTRIBUTION SNAKE ==================== -->
+<!-- ==================== AURORA OSCILLOSCOPE ==================== -->
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-light.svg">
-    <img alt="Aurora 极光贡献动态图" src="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/aurora-snake-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/oscilloscope-cn-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/oscilloscope-cn-light.svg">
+    <img alt="贡献波形示波器 — 极光实时提交信号" src="https://raw.githubusercontent.com/Aurora-lsh/Aurora-lsh/output/oscilloscope-cn-dark.svg" width="100%">
   </picture>
 </div>
 

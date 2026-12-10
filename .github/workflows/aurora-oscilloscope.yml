@@ -1,4 +1,4 @@
-name: Generate Aurora Contribution Snake
+name: Generate Aurora Oscilloscope Contributions
 
 on:
   schedule:
@@ -16,13 +16,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate Aurora contribution snake SVGs
-        uses: Platane/snk@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/aurora-snake-light.svg?color_snake=#059669&color_dots=#ebedf0,#a7f3d0,#34d399,#0284c7,#4f46e5
-            dist/aurora-snake-dark.svg?color_snake=#34d399&color_dots=#161b22,#0d3b34,#10b981,#38bdf8,#818cf8
+          node-version: "20"
+
+      - name: Generate Aurora oscilloscope SVGs
+        run: node scripts/generate-oscilloscope.mjs
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUT_DIR: dist
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
