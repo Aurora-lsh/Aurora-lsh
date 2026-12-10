@@ -21,37 +21,29 @@
   <g clip-path="url(#cclip-digit-dark)">
     <rect x="0" y="0" width="420" height="172" fill="url(#cbg-digit-dark)"/>
     <rect x="0" y="0" width="420" height="172" fill="url(#cglow-digit-dark)"/>
-    <!-- Top Accent Line -->
     <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-digit-dark)"/>
 
-    <!-- Header Row: Icon + Tag -->
     <g transform="translate(22, 20)">
       <rect x="0" y="0" width="30" height="30" rx="8" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
       <rect x='7' y='7' width='6.5' height='6.5' rx='1.5' stroke='#A78BFA' stroke-width='1.4'/><rect x='16.5' y='7' width='6.5' height='6.5' rx='1.5' stroke='#38BDF8' stroke-width='1.4'/><rect x='7' y='16.5' width='6.5' height='6.5' rx='1.5' stroke='#38BDF8' stroke-width='1.4'/><rect x='16.5' y='16.5' width='6.5' height='6.5' rx='1.5' stroke='#A78BFA' stroke-width='1.4'/>
     </g>
 
-    <!-- Category Pill (Top Right) -->
-    <rect x="292" y="23" width="106" height="22" rx="11" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
-    <text x="345" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.6">DEEP LEARNING</text>
+    <rect x="322" y="23" width="76" height="22" rx="11" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
+    <text x="360" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.6">CNN · CV</text>
 
-    <!-- Repository Title -->
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" letter-spacing="-0.2">Handwritten-Digit-Recognition</text>
 
-    <!-- Two-line Concise Description -->
     <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">基于卷积神经网络 (CNN) 的手写数字识别项目</text>
     <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">从数据预处理到卷积建模的视觉识别核心实践</text>
 
-    <!-- Divider -->
     <line x1="22" y1="130" x2="398" y2="130" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Footer Metadata -->
     <circle cx="28" cy="149" r="4" fill="#3572A5"/>
     <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8">Python</text>
 
     <text x="128" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">CNN · Computer Vision</text>
     
 
-    <!-- Subtle Arrow -->
     <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#A78BFA">↗</text>
   </g>
 

@@ -21,30 +21,23 @@
   <g clip-path="url(#cclip-face-light)">
     <rect x="0" y="0" width="420" height="172" fill="url(#cbg-face-light)"/>
     <rect x="0" y="0" width="420" height="172" fill="url(#cglow-face-light)"/>
-    <!-- Top Accent Line -->
     <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-face-light)"/>
 
-    <!-- Header Row: Icon + Tag -->
     <g transform="translate(22, 20)">
       <rect x="0" y="0" width="30" height="30" rx="8" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
       <path d='M6 15 C9 9.5, 21 9.5, 24 15 C21 20.5, 9 20.5, 6 15 Z' stroke='#7C3AED' stroke-width='1.5'/><circle cx='15' cy='15' r='3' fill='#0284C7'/>
     </g>
 
-    <!-- Category Pill (Top Right) -->
     <rect x="280" y="23" width="118" height="22" rx="11" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1"/>
     <text x="339" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#6D28D9" letter-spacing="0.6">VISION · PYTORCH</text>
 
-    <!-- Repository Title -->
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#0F172A" letter-spacing="-0.2">CNN-Face-Recognition</text>
 
-    <!-- Two-line Concise Description -->
     <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">基于 PyTorch 与 ResNet18 的人脸识别项目</text>
     <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">实现 32 分类明星人脸特征提取与分类训练管线</text>
 
-    <!-- Divider -->
     <line x1="22" y1="130" x2="398" y2="130" stroke="#E2E8F0" stroke-width="1"/>
 
-    <!-- Footer Metadata -->
     <circle cx="28" cy="149" r="4" fill="#3572A5"/>
     <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#475569">Python</text>
 
@@ -53,7 +46,6 @@
     <text x="0" y="15" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#D97706">★ 1</text>
   </g>
 
-    <!-- Subtle Arrow -->
     <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#7C3AED">↗</text>
   </g>
 

@@ -40,13 +40,13 @@
 
 <br/>
 
-<!-- ==================== 02 · AI · AGENT & VISION ==================== -->
+<!-- ==================== 02 · AI AGENTS & APPS ==================== -->
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-ai-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-ai-light.svg">
-    <img alt="02 · AI · Agent & Vision" src="./assets/sec-ai-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-agent-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-agent-light.svg">
+    <img alt="02 · AI Agents & Apps" src="./assets/sec-agent-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -68,6 +68,18 @@
   </a>
 </p>
 
+<br/>
+
+<!-- ==================== 03 · COMPUTER VISION ==================== -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-cv-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-cv-light.svg">
+    <img alt="03 · Computer Vision" src="./assets/sec-cv-dark.svg" width="100%">
+  </picture>
+</div>
+
 <p align="center">
   <a href="https://github.com/Aurora-lsh/CNN-Face-Recognition">
     <picture>
@@ -88,13 +100,13 @@
 
 <br/>
 
-<!-- ==================== 03 · TECH ARCHITECTURE ==================== -->
+<!-- ==================== 04 · TECH ARCHITECTURE ==================== -->
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-stack-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/sec-stack-light.svg">
-    <img alt="03 · Tech Architecture" src="./assets/sec-stack-dark.svg" width="100%">
+    <img alt="04 · Tech Architecture" src="./assets/sec-stack-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -108,6 +120,40 @@
 
 <br/>
 
+<!-- ==================== 05 · GET IN TOUCH ==================== -->
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-contact-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-contact-light.svg">
+    <img alt="05 · Get in Touch" src="./assets/sec-contact-dark.svg" width="100%">
+  </picture>
+</div>
+
+<p align="center">
+  <a href="mailto:lsheng0620@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-light.svg">
+      <img alt="Gmail: lsheng0620@gmail.com" src="./assets/contact-gmail-dark.svg" width="48.5%">
+    </picture>
+  </a>
+  &nbsp;
+  <a href="mailto:ls040620@163.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-light.svg">
+      <img alt="163 Mail: ls040620@163.com" src="./assets/contact-163-dark.svg" width="48.5%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub><code>lsheng0620@gmail.com</code> &nbsp;·&nbsp; <code>ls040620@163.com</code></sub>
+</p>
+
+<br/>
+
 <details>
   <summary><sub><b>Repository Index · 全部仓库快速目录</b></sub></summary>
   <br/>
@@ -116,10 +162,10 @@
 | :--- | :--- | :--- | :--- |
 | **嵌入式 / AIoT** | [`xiaozhi-esp32`](https://github.com/Aurora-lsh/xiaozhi-esp32) | ESP32 端侧 AI 语音交互硬件固件 | `C++` `ESP32` |
 | **嵌入式 / AIoT** | [`xiaozhi-esp32-server`](https://github.com/Aurora-lsh/xiaozhi-esp32-server) | xiaozhi-esp32 配套端云后端服务 | `JavaScript` `AIoT` |
-| **AI · Agent** | [`KnowledgeFlow-skill`](https://github.com/Aurora-lsh/KnowledgeFlow-skill) | 多源学习资料融合整理并自动同步至 Notion 的 Agent Skill | `Agent Skill` `Notion` |
-| **AI · Multimodal** | [`MoodPaws`](https://github.com/Aurora-lsh/MoodPaws) | 基于多模态情绪转义的宠物寄养屋 | `JavaScript` `Multimodal` |
-| **AI · Vision** | [`CNN-Face-Recognition`](https://github.com/Aurora-lsh/CNN-Face-Recognition) | 基于 PyTorch 与 ResNet18 的 32 分类明星人脸识别 | `Python` `PyTorch` |
-| **AI · Vision** | [`Handwritten-Digit-Recognition`](https://github.com/Aurora-lsh/Handwritten-Digit-Recognition) | 基于卷积神经网络 (CNN) 的手写数字识别 | `Python` `CNN` |
+| **Agent 应用** | [`KnowledgeFlow-skill`](https://github.com/Aurora-lsh/KnowledgeFlow-skill) | 多源学习资料融合整理并自动同步至 Notion 的 Agent Skill | `Agent Skill` `Notion` |
+| **Agent 应用** | [`MoodPaws`](https://github.com/Aurora-lsh/MoodPaws) | 基于多模态情绪转义的宠物寄养屋 | `JavaScript` `Multimodal` |
+| **视觉 / CV** | [`CNN-Face-Recognition`](https://github.com/Aurora-lsh/CNN-Face-Recognition) | 基于 PyTorch 与 ResNet18 的 32 分类明星人脸识别 | `Python` `PyTorch` |
+| **视觉 / CV** | [`Handwritten-Digit-Recognition`](https://github.com/Aurora-lsh/Handwritten-Digit-Recognition) | 基于卷积神经网络 (CNN) 的手写数字识别 | `Python` `CNN` |
 
 </details>
 

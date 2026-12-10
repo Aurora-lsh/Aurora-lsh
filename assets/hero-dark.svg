@@ -48,33 +48,25 @@
   </style>
 
   <g clip-path="url(#hero-clip-dark)">
-    <!-- Background -->
     <rect x="0" y="0" width="860" height="256" fill="url(#hero-bg-dark)"/>
-    <!-- Subtle Blueprint Grid on right half -->
     <rect x="0" y="0" width="860" height="256" fill="url(#grid-dark)" mask="url(#grid-mask-dark)"/>
-    <!-- Aurora Ambient Glow -->
     <rect x="0" y="0" width="860" height="256" fill="url(#glow-a-dark)"/>
     <rect x="0" y="0" width="860" height="256" fill="url(#glow-b-dark)"/>
-    <!-- Top subtle aurora hairline -->
     <rect x="0" y="0" width="860" height="2.5" fill="url(#aurora-text-dark)"/>
 
     <!-- Right-side Abstract Artwork: Silicon + Neural Constellation -->
     <g transform="translate(556, 16)">
-      <!-- Concentric orbital arcs -->
       <circle cx="152" cy="112" r="96" stroke="#334155" stroke-width="1" stroke-dasharray="3 6" opacity="0.65"/>
       <circle cx="152" cy="112" r="64" stroke="#334155" stroke-width="1" opacity="0.55"/>
       <circle cx="152" cy="112" r="34" stroke="url(#aurora-ribbon-dark)" stroke-width="1.2" opacity="0.75"/>
 
-      <!-- Flowing Aurora Wave Traces -->
       <path d="M 18 158 C 72 158, 90 64, 152 64 C 210 64, 218 136, 282 114" stroke="url(#aurora-ribbon-dark)" stroke-width="2" stroke-linecap="round" opacity="0.9"/>
       <path d="M 32 182 C 98 176, 108 98, 166 104 C 214 109, 232 162, 278 148" stroke="#34D399" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
       <path d="M 48 64 C 102 44, 134 152, 198 148 C 236 146, 254 88, 284 74" stroke="#818CF8" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
 
-      <!-- Embedded Chip Minimal Motif (Left Node) -->
       <g class="float-slow" transform="translate(46, 98)">
         <rect x="0" y="0" width="36" height="36" rx="8" fill="#131C2E" stroke="#34D399" stroke-width="1.3"/>
         <rect x="10" y="10" width="16" height="16" rx="3" fill="#0D2926" stroke="#22D3EE" stroke-width="1"/>
-        <!-- Chip pins -->
         <line x1="12" y1="-5" x2="12" y2="0" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
         <line x1="24" y1="-5" x2="24" y2="0" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
         <line x1="12" y1="36" x2="12" y2="41" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
@@ -85,11 +77,9 @@
         <line x1="36" y1="24" x2="41" y2="24" stroke="#34D399" stroke-width="1.3" stroke-linecap="round"/>
       </g>
 
-      <!-- Center Core Node -->
       <circle cx="152" cy="112" r="10" fill="#0E1420" stroke="url(#aurora-ribbon-dark)" stroke-width="2"/>
       <circle cx="152" cy="112" r="4" fill="#38BDF8" class="pulse"/>
 
-      <!-- AI Constellation Nodes (Right) -->
       <g class="float-delay">
         <line x1="214" y1="68" x2="246" y2="96" stroke="#818CF8" stroke-width="1.1" opacity="0.7"/>
         <line x1="214" y1="68" x2="226" y2="132" stroke="#38BDF8" stroke-width="1.1" opacity="0.6"/>
@@ -99,44 +89,37 @@
         <circle cx="226" cy="132" r="6.5" fill="#131C2E" stroke="#C084FC" stroke-width="1.6"/>
       </g>
 
-      <!-- Coordinate Micro-labels -->
       <text x="20" y="206" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">EDGE · SILICON</text>
-      <text x="190" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">NEURAL · AGENT</text>
+      <text x="190" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" letter-spacing="1.2">AGENT · VISION</text>
     </g>
 
     <!-- Left Content Column -->
     <g transform="translate(42, 36)">
-      <!-- Eyebrow Status Pill -->
       <rect x="0" y="0" width="218" height="26" rx="13" fill="#162238" stroke="#263859" stroke-width="1"/>
       <circle cx="16" cy="13" r="4" fill="#34D399" class="pulse"/>
       <text x="29" y="16.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="1">EMBEDDED × AI BUILDER</text>
 
-      <!-- Display Title -->
       <text x="0" y="82" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">
         <tspan fill="url(#aurora-text-dark)">Aurora</tspan><tspan fill="#F1F5F9">-lsh</tspan>
       </text>
 
-      <!-- Editorial Tagline -->
       <text x="0" y="116" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="500" fill="#94A3B8">
         探索嵌入式硬件与人工智能的交叉边界
       </text>
       <text x="0" y="139" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" letter-spacing="0.4">
-        From ESP32 Edge Devices to Multimodal AI &amp; Agent Workflows
+        Embedded AIoT · AI Agent Applications · Computer Vision
       </text>
 
       <!-- Domain Focus Chips -->
       <g transform="translate(0, 160)">
-        <!-- Chip 1 -->
         <rect x="0" y="0" width="146" height="28" rx="8" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
         <circle cx="14" cy="14" r="3.2" fill="#34D399"/>
         <text x="24" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#5EEAD4">Embedded · ESP32</text>
 
-        <!-- Chip 2 -->
         <rect x="156" y="0" width="140" height="28" rx="8" fill="#181E3B" stroke="#2E3A70" stroke-width="1"/>
         <circle cx="170" cy="14" r="3.2" fill="#818CF8"/>
         <text x="180" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#A5B4FC">AI Agent · Apps</text>
 
-        <!-- Chip 3 -->
         <rect x="306" y="0" width="146" height="28" rx="8" fill="#22193A" stroke="#3E2C6E" stroke-width="1"/>
         <circle cx="320" cy="14" r="3.2" fill="#A78BFA"/>
         <text x="330" y="18" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#C4B5FD">PyTorch · Vision</text>
@@ -144,6 +127,5 @@
     </g>
   </g>
 
-  <!-- Outer Frame Border -->
   <rect x="0.5" y="0.5" width="859" height="255" rx="18" stroke="#233047" stroke-width="1"/>
 </svg>

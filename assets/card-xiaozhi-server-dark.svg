@@ -21,37 +21,29 @@
   <g clip-path="url(#cclip-espsrv-dark)">
     <rect x="0" y="0" width="420" height="172" fill="url(#cbg-espsrv-dark)"/>
     <rect x="0" y="0" width="420" height="172" fill="url(#cglow-espsrv-dark)"/>
-    <!-- Top Accent Line -->
     <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-espsrv-dark)"/>
 
-    <!-- Header Row: Icon + Tag -->
     <g transform="translate(22, 20)">
       <rect x="0" y="0" width="30" height="30" rx="8" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
       <rect x='7' y='7' width='16' height='6' rx='2' stroke='#34D399' stroke-width='1.4'/><rect x='7' y='17' width='16' height='6' rx='2' stroke='#22D3EE' stroke-width='1.4'/><circle cx='11' cy='10' r='1' fill='#34D399'/><circle cx='11' cy='20' r='1' fill='#22D3EE'/>
     </g>
 
-    <!-- Category Pill (Top Right) -->
     <rect x="296" y="23" width="102" height="22" rx="11" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
     <text x="347" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5EEAD4" letter-spacing="0.6">AIoT BACKEND</text>
 
-    <!-- Repository Title -->
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" letter-spacing="-0.2">xiaozhi-esp32-server</text>
 
-    <!-- Two-line Concise Description -->
     <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">为 xiaozhi-esp32 打造的端云配套后端服务</text>
     <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">承载语音对话调度、模型接入与设备长连接管理</text>
 
-    <!-- Divider -->
     <line x1="22" y1="130" x2="398" y2="130" stroke="#1E293B" stroke-width="1"/>
 
-    <!-- Footer Metadata -->
     <circle cx="28" cy="149" r="4" fill="#F1E05A"/>
     <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8">JavaScript</text>
 
     <text x="128" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Fork · Cloud Service</text>
     
 
-    <!-- Subtle Arrow -->
     <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#34D399">↗</text>
   </g>
 

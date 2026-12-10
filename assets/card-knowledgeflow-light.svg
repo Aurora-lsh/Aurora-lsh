@@ -21,30 +21,23 @@
   <g clip-path="url(#cclip-kf-light)">
     <rect x="0" y="0" width="420" height="172" fill="url(#cbg-kf-light)"/>
     <rect x="0" y="0" width="420" height="172" fill="url(#cglow-kf-light)"/>
-    <!-- Top Accent Line -->
     <rect x="0" y="0" width="420" height="2.2" fill="url(#caccent-kf-light)"/>
 
-    <!-- Header Row: Icon + Tag -->
     <g transform="translate(22, 20)">
       <rect x="0" y="0" width="30" height="30" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
       <path d='M15 6 L17.2 12.8 L24 15 L17.2 17.2 L15 24 L12.8 17.2 L6 15 L12.8 12.8 Z' stroke='#4F46E5' stroke-width='1.5' stroke-linejoin='round'/>
     </g>
 
-    <!-- Category Pill (Top Right) -->
     <rect x="302" y="23" width="96" height="22" rx="11" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
     <text x="350" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#4338CA" letter-spacing="0.6">AGENT SKILL</text>
 
-    <!-- Repository Title -->
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#0F172A" letter-spacing="-0.2">KnowledgeFlow-skill</text>
 
-    <!-- Two-line Concise Description -->
     <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">PPT / PDF / Word 多源学习资料自动整理技能</text>
     <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">按知识点融合深度讲解并确定性同步至 Notion</text>
 
-    <!-- Divider -->
     <line x1="22" y1="130" x2="398" y2="130" stroke="#E2E8F0" stroke-width="1"/>
 
-    <!-- Footer Metadata -->
     <circle cx="28" cy="149" r="4" fill="#818CF8"/>
     <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#475569">AI Skill</text>
 
@@ -53,7 +46,6 @@
     <text x="0" y="15" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#D97706">★ 2</text>
   </g>
 
-    <!-- Subtle Arrow -->
     <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#4F46E5">↗</text>
   </g>
 
