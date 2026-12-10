@@ -2,9 +2,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=3">
-    <img alt="lsheng (@Aurora-lsh) — Embedded × AI Builder" src="./assets/hero-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-lsheng-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-lsheng-light.svg">
+    <img alt="lsheng (@Aurora-lsh) — Embedded × AI Builder" src="./assets/hero-lsheng-dark.svg" width="100%">
   </picture>
 </div>
 
@@ -14,19 +14,19 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-projects-light.svg?v=3">
-    <img alt="01 · Full Projects" src="./assets/sec-projects-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-projects-light.svg">
+    <img alt="01 · Full Projects" src="./assets/sec-projects-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/MoodPaws"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moodpaws-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-moodpaws-light.svg?v=3"><img alt="MoodPaws" src="./assets/card-moodpaws-dark.svg?v=3" width="100%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/MoodPaws"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-moodpaws-wide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-moodpaws-wide-light.svg"><img alt="MoodPaws" src="./assets/card-moodpaws-wide-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/xiaozhi-esp32"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaozhi-esp32-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaozhi-esp32-light.svg?v=3"><img alt="xiaozhi-esp32" src="./assets/card-xiaozhi-esp32-dark.svg?v=3" width="48.5%"></picture></a>&nbsp;
-  <a href="https://github.com/Aurora-lsh/xiaozhi-esp32-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaozhi-server-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaozhi-server-light.svg?v=3"><img alt="xiaozhi-esp32-server" src="./assets/card-xiaozhi-server-dark.svg?v=3" width="48.5%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/xiaozhi-esp32"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaozhi-esp32-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaozhi-esp32-v2-light.svg"><img alt="xiaozhi-esp32" src="./assets/card-xiaozhi-esp32-v2-dark.svg" width="48.5%"></picture></a>&nbsp;
+  <a href="https://github.com/Aurora-lsh/xiaozhi-esp32-server"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-xiaozhi-server-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-xiaozhi-server-v2-light.svg"><img alt="xiaozhi-esp32-server" src="./assets/card-xiaozhi-server-v2-dark.svg" width="48.5%"></picture></a>
 </p>
 
 <br/>
@@ -35,15 +35,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-tech-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-tech-light.svg?v=3">
-    <img alt="02 · Tech & Algorithms" src="./assets/sec-tech-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-tech-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-tech-light.svg">
+    <img alt="02 · Tech & Algorithms" src="./assets/sec-tech-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/CNN-Face-Recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cnn-face-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-cnn-face-light.svg?v=3"><img alt="CNN-Face-Recognition" src="./assets/card-cnn-face-dark.svg?v=3" width="48.5%"></picture></a>&nbsp;
-  <a href="https://github.com/Aurora-lsh/Handwritten-Digit-Recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-digit-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-digit-light.svg?v=3"><img alt="Handwritten-Digit-Recognition" src="./assets/card-digit-dark.svg?v=3" width="48.5%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/CNN-Face-Recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-cnn-face-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-cnn-face-light.svg"><img alt="CNN-Face-Recognition" src="./assets/card-cnn-face-dark.svg" width="48.5%"></picture></a>&nbsp;
+  <a href="https://github.com/Aurora-lsh/Handwritten-Digit-Recognition"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-digit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-digit-light.svg"><img alt="Handwritten-Digit-Recognition" src="./assets/card-digit-dark.svg" width="48.5%"></picture></a>
 </p>
 
 <br/>
@@ -52,14 +52,14 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-tools-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-tools-light.svg?v=3">
-    <img alt="03 · Tools & Skills" src="./assets/sec-tools-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-tools-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-tools-light.svg">
+    <img alt="03 · Tools & Skills" src="./assets/sec-tools-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/KnowledgeFlow-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-knowledgeflow-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/card-knowledgeflow-light.svg?v=3"><img alt="KnowledgeFlow-skill" src="./assets/card-knowledgeflow-dark.svg?v=3" width="100%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/KnowledgeFlow-skill"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-knowledgeflow-wide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-knowledgeflow-wide-light.svg"><img alt="KnowledgeFlow-skill" src="./assets/card-knowledgeflow-wide-dark.svg" width="100%"></picture></a>
 </p>
 
 <br/>
@@ -68,15 +68,15 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-contact-dark.svg?v=4">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-contact-light.svg?v=4">
-    <img alt="04 · Get in Touch" src="./assets/sec-contact-dark.svg?v=4" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-contact-04-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/sec-contact-04-light.svg">
+    <img alt="04 · Get in Touch" src="./assets/sec-contact-04-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <a href="mailto:lsheng0620@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-light.svg?v=3"><img alt="Gmail: lsheng0620@gmail.com" src="./assets/contact-gmail-dark.svg?v=3" width="48.5%"></picture></a>&nbsp;
-  <a href="mailto:ls040620@163.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-dark.svg?v=3"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-light.svg?v=3"><img alt="163 Mail: ls040620@163.com" src="./assets/contact-163-dark.svg?v=3" width="48.5%"></picture></a>
+  <a href="mailto:lsheng0620@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-light.svg"><img alt="Gmail: lsheng0620@gmail.com" src="./assets/contact-gmail-dark.svg" width="48.5%"></picture></a>&nbsp;
+  <a href="mailto:ls040620@163.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-light.svg"><img alt="163 Mail: ls040620@163.com" src="./assets/contact-163-dark.svg" width="48.5%"></picture></a>
 </p>
 
 <p align="center">
@@ -106,8 +106,8 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=3">
-    <img alt="lsheng Footer" src="./assets/footer-dark.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-lsheng-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-lsheng-light.svg">
+    <img alt="lsheng Footer" src="./assets/footer-lsheng-dark.svg" width="100%">
   </picture>
 </div>
