@@ -1,32 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="68" viewBox="0 0 420 68" fill="none">
   <defs>
     <linearGradient id="ebg-gmail-light" x1="0" y1="0" x2="420" y2="68" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F8FAFC"/>
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F8FAFC"/>
     </linearGradient>
     <linearGradient id="eacc-gmail-light" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#4F46E5"/>
+      <stop offset="0%" stop-color="#0284C7"/><stop offset="100%" stop-color="#4F46E5"/>
     </linearGradient>
-    <clipPath id="eclip-gmail-light">
-      <rect x="0.5" y="0.5" width="419" height="67" rx="13"/>
-    </clipPath>
+    <clipPath id="eclip-gmail-light"><rect x="0.5" y="0.5" width="419" height="67" rx="13"/></clipPath>
   </defs>
-
   <g clip-path="url(#eclip-gmail-light)">
     <rect x="0" y="0" width="420" height="68" fill="url(#ebg-gmail-light)"/>
     <rect x="0" y="0" width="3.5" height="68" fill="url(#eacc-gmail-light)"/>
-
     <g transform="translate(20, 17)">
       <rect x="0" y="0" width="34" height="34" rx="9" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
       <rect x="8" y="10.5" width="18" height="13" rx="2.2" stroke="#0284C7" stroke-width="1.5"/>
       <path d="M9.5 12.2 L17 17.8 L24.5 12.2" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-
-    <text x="68" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" fill="#64748B" letter-spacing="1">GMAIL</text>
+    <text x="68" y="28" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#64748B">谷歌邮箱 · Gmail</text>
     <text x="68" y="48" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="600" fill="#0F172A">lsheng0620@gmail.com</text>
     <text x="396" y="40" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" fill="#0284C7">↗</text>
   </g>
-
   <rect x="0.5" y="0.5" width="419" height="67" rx="13" stroke="#E2E8F0" stroke-width="1"/>
 </svg>

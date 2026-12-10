@@ -1,23 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" fill="none">
   <defs>
     <linearGradient id="cbg-esp32-dark" x1="0" y1="0" x2="420" y2="172" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0E1420"/>
-      <stop offset="100%" stop-color="#131C2E"/>
+      <stop offset="0%" stop-color="#0E1420"/><stop offset="100%" stop-color="#131C2E"/>
     </linearGradient>
     <linearGradient id="caccent-esp32-dark" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="65%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399"/><stop offset="65%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="cglow-esp32-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 16) rotate(135) scale(140 85)">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.24"/><stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="cclip-esp32-dark">
-      <rect x="0.5" y="0.5" width="419" height="171" rx="14"/>
-    </clipPath>
+    <clipPath id="cclip-esp32-dark"><rect x="0.5" y="0.5" width="419" height="171" rx="14"/></clipPath>
   </defs>
-
   <g clip-path="url(#cclip-esp32-dark)">
     <rect x="0" y="0" width="420" height="172" fill="url(#cbg-esp32-dark)"/>
     <rect x="0" y="0" width="420" height="172" fill="url(#cglow-esp32-dark)"/>
@@ -28,24 +21,19 @@
       <rect x='8' y='8' width='14' height='14' rx='3' stroke='#34D399' stroke-width='1.5'/><circle cx='15' cy='15' r='2.5' fill='#38BDF8'/><line x1='11' y1='4' x2='11' y2='8' stroke='#34D399' stroke-width='1.3'/><line x1='19' y1='4' x2='19' y2='8' stroke='#34D399' stroke-width='1.3'/><line x1='11' y1='22' x2='11' y2='26' stroke='#34D399' stroke-width='1.3'/><line x1='19' y1='22' x2='19' y2='26' stroke='#34D399' stroke-width='1.3'/>
     </g>
 
-    <rect x="280" y="23" width="118" height="22" rx="11" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
-    <text x="339" y="37.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" fill="#5EEAD4" letter-spacing="0.6">AIoT · ESP32 端侧</text>
+    <rect x="290" y="22" width="108" height="24" rx="12" fill="#0D2926" stroke="#164E46" stroke-width="1"/>
+    <text x="344" y="37.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#5EEAD4">ESP32 · 硬件端</text>
 
     <text x="22" y="75" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="17" font-weight="700" fill="#F1F5F9" letter-spacing="-0.2">xiaozhi-esp32</text>
-
     <text x="22" y="99" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">ESP32 AI 语音助手端侧硬件固件工程</text>
     <text x="22" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#94A3B8">打通音频采集、端侧联网控制与实时语音交互</text>
 
     <line x1="22" y1="130" x2="398" y2="130" stroke="#1E293B" stroke-width="1"/>
-
     <circle cx="28" cy="149" r="4" fill="#F34B7D"/>
     <text x="39" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#94A3B8">C++</text>
-
-    <text x="128" y="153" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">Hardware · Firmware</text>
+    <text x="128" y="153" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11" fill="#64748B">嵌入式固件 · 语音交互</text>
     
-
     <text x="396" y="154" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="600" fill="#34D399">↗</text>
   </g>
-
   <rect x="0.5" y="0.5" width="419" height="171" rx="14" stroke="#233047" stroke-width="1"/>
 </svg>

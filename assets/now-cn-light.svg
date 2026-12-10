@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="56" viewBox="0 0 860 56" fill="none">
+  <defs>
+    <linearGradient id="now-bg-light" x1="0" y1="0" x2="860" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#F7FAFF"/>
+    </linearGradient>
+    <linearGradient id="now-edge-light" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/><stop offset="50%" stop-color="#0284C7"/><stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <radialGradient id="now-glow-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(70 28) scale(180 42)">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.12"/><stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="now-clip-light"><rect x="0.5" y="0.5" width="859" height="55" rx="13"/></clipPath>
+  </defs>
+  <style>
+    .live-dot { animation: livePulse 2.4s ease-in-out infinite; }
+    @keyframes livePulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+  <g clip-path="url(#now-clip-light)">
+    <rect x="0" y="0" width="860" height="56" fill="url(#now-bg-light)"/>
+    <rect x="0" y="0" width="860" height="56" fill="url(#now-glow-light)"/>
+    <rect x="0" y="0" width="3.5" height="56" fill="url(#now-edge-light)"/>
+
+    <!-- 近期专注 Pill -->
+    <rect x="18" y="15" width="86" height="26" rx="13" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle cx="32" cy="28" r="3.4" fill="#059669" class="live-dot"/>
+    <text x="43" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#047857">近期专注</text>
+
+    <text x="118" y="32.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">肌电手环嵌入式控制系统</text>
+    <line x1="284" y1="19" x2="284" y2="37" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="300" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#475569">sEMG 底层采集<tspan dx="8" fill="#0284C7">→</tspan><tspan dx="8">手部姿态估计</tspan><tspan dx="8" fill="#0284C7">→</tspan><tspan dx="8">灵巧手动作复现</tspan></text>
+
+    <!-- 具身智能 Pill -->
+    <rect x="752" y="15" width="90" height="26" rx="13" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <circle cx="767" cy="28" r="3" fill="#6366F1"/>
+    <text x="778" y="32" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" font-weight="600" fill="#4338CA">具身智能</text>
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="55" rx="13" stroke="#E2E8F0" stroke-width="1"/>
+</svg>

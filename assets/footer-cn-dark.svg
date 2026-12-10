@@ -1,33 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72" fill="none">
   <defs>
     <linearGradient id="fbg-dark" x1="0" y1="0" x2="860" y2="72" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0E1420"/>
-      <stop offset="100%" stop-color="#131C2E"/>
+      <stop offset="0%" stop-color="#0E1420"/><stop offset="100%" stop-color="#131C2E"/>
     </linearGradient>
     <linearGradient id="fwave-dark" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/><stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28"/><stop offset="100%" stop-color="#818CF8" stop-opacity="0.22"/>
     </linearGradient>
     <linearGradient id="fline-dark" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399"/>
-      <stop offset="50%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#818CF8"/>
+      <stop offset="0%" stop-color="#34D399"/><stop offset="50%" stop-color="#38BDF8"/><stop offset="100%" stop-color="#818CF8"/>
     </linearGradient>
-    <clipPath id="fclip-dark">
-      <rect x="0.5" y="0.5" width="859" height="71" rx="14"/>
-    </clipPath>
+    <clipPath id="fclip-dark"><rect x="0.5" y="0.5" width="859" height="71" rx="14"/></clipPath>
   </defs>
-
   <g clip-path="url(#fclip-dark)">
     <rect x="0" y="0" width="860" height="72" fill="url(#fbg-dark)"/>
     <path d="M 0 54 Q 215 26, 430 48 T 860 38 L 860 72 L 0 72 Z" fill="url(#fwave-dark)"/>
     <path d="M 0 54 Q 215 26, 430 48 T 860 38" stroke="url(#fline-dark)" stroke-width="1.3" fill="none" opacity="0.75"/>
-
     <text x="28" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" fill="#F1F5F9">lsheng</text>
-    <text x="86" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">·  Curiosity from Silicon to Intelligence</text>
+    <text x="86" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">·  探索硅基智能走向物理世界</text>
     <text x="832" y="34" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#64748B">github.com/Aurora-lsh</text>
   </g>
-
   <rect x="0.5" y="0.5" width="859" height="71" rx="14" stroke="#233047" stroke-width="1"/>
 </svg>
