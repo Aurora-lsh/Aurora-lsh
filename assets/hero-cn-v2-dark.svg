@@ -80,8 +80,8 @@
         <tspan fill="url(#hc-title-dark)">lsheng</tspan><tspan fill="#34D399">.</tspan>
       </text>
 
-      <text x="0" y="118" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#CBD5E1" letter-spacing="0.6">
-        探索硅基智能走向物理世界
+      <text x="0" y="118" fill="#CBD5E1">
+        <tspan font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" font-weight="600" letter-spacing="0.7">EMBEDDED × AI × EMBODIED</tspan><tspan dx="8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#334155">·</tspan><tspan dx="8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" letter-spacing="0.4">探索硅基智能走向物理世界</tspan>
       </text>
     </g>
 
@@ -95,7 +95,7 @@
       <text x="132" y="0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600"><tspan font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#A78BFA">02</tspan><tspan dx="8" fill="#CBD5E1">技术类</tspan></text>
       <text x="226" y="0" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#334155">/</text>
       <text x="250" y="0" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600"><tspan font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" fill="#38BDF8">03</tspan><tspan dx="8" fill="#CBD5E1">工具类</tspan></text>
-      <text x="768" y="0" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#64748B" letter-spacing="0.8">极光 · 个人开源主页</text>
+      <text x="768" y="0" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B" letter-spacing="1">AURORA · PORTFOLIO</text>
     </g>
   </g>
 

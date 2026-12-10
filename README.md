@@ -2,9 +2,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-cn-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-cn-light.svg">
-    <img alt="lsheng (@Aurora-lsh) — 嵌入式 × AI × 具身智能" src="./assets/hero-cn-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-cn-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-cn-v2-light.svg">
+    <img alt="lsheng (@Aurora-lsh) — EMBEDDED × AI × EMBODIED · 探索硅基智能走向物理世界" src="./assets/hero-cn-v2-dark.svg" width="100%">
   </picture>
 </div>
 
