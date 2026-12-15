@@ -99,7 +99,7 @@
 <td width="50%">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-cn-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-cn-v3-light.svg"><img alt="谷歌邮箱 · Gmail" src="./assets/contact-gmail-cn-v3-dark.svg" width="420"></picture>
 
-```text
+```less
 lsheng0620@gmail.com
 ```
 
@@ -107,7 +107,7 @@ lsheng0620@gmail.com
 <td width="50%">
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-v3-light.svg"><img alt="网易邮箱 · 163" src="./assets/contact-163-cn-v3-dark.svg" width="420"></picture>
 
-```text
+```less
 ls040620@163.com
 ```
 
