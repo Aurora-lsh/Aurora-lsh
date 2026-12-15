@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="42" viewBox="0 0 420 42" fill="none">
+  <defs>
+    <linearGradient id="eh-gmail-light" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Envelope Icon Badge -->
+  <g transform="translate(0, 3)">
+    <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <rect x="7" y="9.5" width="18" height="13" rx="2.2" stroke="#0284C7" stroke-width="1.5"/>
+    <path d="M8.5 11.2 L16 16.8 L23.5 11.2" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Provider Title -->
+  <text x="44" y="23.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#0F172A">谷歌邮箱 · Gmail</text>
+
+  <!-- Subtle Copy Hint Pill -->
+  <rect x="336" y="8" width="84" height="22" rx="11" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="378" y="22.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="10.5" font-weight="600" fill="#4338CA">一键复制 ↓</text>
+
+  <!-- Bottom Subtle Aurora Hairline -->
+  <line x1="0" y1="41" x2="420" y2="41" stroke="url(#eh-gmail-light)" stroke-width="1.2"/>
+</svg>

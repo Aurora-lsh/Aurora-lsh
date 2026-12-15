@@ -94,14 +94,10 @@
   </picture>
 </div>
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-cn-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-cn-v2-light.svg"><img alt="谷歌邮箱: lsheng0620@gmail.com" src="./assets/contact-gmail-cn-v2-dark.svg" width="48.5%"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-v2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-v2-light.svg"><img alt="网易邮箱: ls040620@163.com" src="./assets/contact-163-cn-v2-dark.svg" width="48.5%"></picture>
-</p>
-
 <table>
 <tr>
 <td width="50%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-gmail-cn-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-gmail-cn-v3-light.svg"><img alt="谷歌邮箱 · Gmail" src="./assets/contact-gmail-cn-v3-dark.svg" width="420"></picture>
 
 ```text
 lsheng0620@gmail.com
@@ -109,6 +105,7 @@ lsheng0620@gmail.com
 
 </td>
 <td width="50%">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-163-cn-v3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/contact-163-cn-v3-light.svg"><img alt="网易邮箱 · 163" src="./assets/contact-163-cn-v3-dark.svg" width="420"></picture>
 
 ```text
 ls040620@163.com
