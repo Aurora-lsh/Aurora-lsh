@@ -99,11 +99,11 @@ function buildWaveformPaths(recentDays, vp) {
     } else {
       const norm = Math.log1p(c) / Math.log1p(maxCount);
       const amp = Math.max(9, norm * maxAmp);
-      const dipPre = Math.min(maxDip * 0.55, amp * 0.14);
-      const dipPost = Math.min(maxDip * 0.85, amp * 0.22);
+      const dipPre = Math.min(maxDip * 0.42, amp * 0.11);
+      const dipPost = Math.min(maxDip * 0.62, amp * 0.16);
 
       // Insert crisp sEMG-style biphasic burst around this day's x
-      const dx = step * 0.34;
+      const dx = step * 0.45;
       if (i > 0) {
         pts.push({ x: Math.max(vp.x0, x - dx), y: vp.yBase + dipPre });
       }
@@ -201,7 +201,7 @@ function renderSvg(mode, stats, recentDays) {
     "'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace";
 
   // Viewport rect: x=22..838 (width 816), y=48..146 (height 98)
-  const vp = { x0: 28, x1: 832, yTop: 54, yBase: 128, yBot: 144 };
+  const vp = { x0: 28, x1: 832, yTop: 54, yBase: 124, yBot: 144 };
   const { lineD, areaD, tipX, tipY } = buildWaveformPaths(recentDays, vp);
 
   // Graticule lines (10 vertical divisions + 3 horizontal + center baseline ticks)
@@ -211,15 +211,31 @@ function renderSvg(mode, stats, recentDays) {
     const gx = (22 + (816 / vCount) * i).toFixed(1);
     graticule += `<line x1="${gx}" y1="48" x2="${gx}" y2="146" stroke="${t.grid}" stroke-width="0.8"/>`;
   }
-  for (const gy of [72, 98, 128]) {
-    const isBase = gy === 128;
+  for (const gy of [70, 97, 124]) {
+    const isBase = gy === 124;
     graticule += `<line x1="22" y1="${gy}" x2="838" y2="${gy}" stroke="${isBase ? t.baseline : t.grid}" stroke-width="${isBase ? "1" : "0.8"}"${isBase ? ' stroke-dasharray="4 4"' : ""}/>`;
   }
   // Precision scope tick marks along baseline
   for (let i = 0; i <= 40; i++) {
     const tx = (28 + ((832 - 28) / 40) * i).toFixed(1);
     const len = i % 4 === 0 ? 4 : 2;
-    graticule += `<line x1="${tx}" y1="${128 - len}" x2="${tx}" y2="${128 + len}" stroke="${t.tick}" stroke-width="0.7" opacity="0.65"/>`;
+    graticule += `<line x1="${tx}" y1="${124 - len}" x2="${tx}" y2="${124 + len}" stroke="${t.tick}" stroke-width="0.7" opacity="0.65"/>`;
+  }
+  // Subtle dynamic month boundary labels along bottom of viewport
+  let monthLabels = "";
+  const nDays = recentDays.length;
+  const xStep = (vp.x1 - vp.x0) / Math.max(1, nDays - 1);
+  let lastMonth = "";
+  for (let i = 0; i < nDays; i++) {
+    const ym = recentDays[i].date.slice(0, 7);
+    if (ym !== lastMonth) {
+      lastMonth = ym;
+      const mx = vp.x0 + i * xStep;
+      if (mx >= 66 && mx <= 790) {
+        const mNum = Number(ym.slice(5, 7));
+        monthLabels += `<text x="${mx.toFixed(1)}" y="142" font-family="${fontMono}" font-size="9" fill="${t.textMuted}" opacity="0.72">${mNum}月</text>`;
+      }
+    }
   }
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="860" height="196" viewBox="0 0 860 196" fill="none">
@@ -303,7 +319,8 @@ function renderSvg(mode, stats, recentDays) {
 
       <!-- Axis Micro Labels -->
       <text x="30" y="61" font-family="${fontSans}" font-size="9.5" fill="${t.textMuted}" opacity="0.75">峰值</text>
-      <text x="30" y="124" font-family="${fontSans}" font-size="9.5" fill="${t.textMuted}" opacity="0.75">基线</text>
+      <text x="30" y="120" font-family="${fontSans}" font-size="9.5" fill="${t.textMuted}" opacity="0.75">基线</text>
+      ${monthLabels}
     </g>
     <rect x="22.5" y="48.5" width="815" height="97" rx="9" stroke="${t.screenBorder}" stroke-width="1"/>
 
