@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { computeStats, parseContributionHtml } from "./contributions.mjs";
 
 const USER = process.env.GITHUB_USER || "Aurora-lsh";
 const TOKEN = process.env.GITHUB_TOKEN || "";
@@ -52,46 +53,12 @@ async function fetchViaGraphQL(username, token) {
 
 async function fetchViaPublicHtml(username) {
   const res = await fetch(`https://github.com/users/${username}/contributions`, {
-    headers: { "User-Agent": "aurora-oscilloscope-generator" },
+    headers: { "User-Agent": "aurora-oscilloscope-generator", "Accept-Language": "en-US" },
   });
   if (!res.ok) {
     throw new Error(`HTML fetch HTTP ${res.status}`);
   }
-  const html = await res.text();
-
-  // Map tooltip id -> count
-  const tooltipCounts = new Map();
-  const tipRegex = /<tool-tip[^>]*for="([^"]+)"[^>]*>([^<]+)<\/tool-tip>/g;
-  let tm;
-  while ((tm = tipRegex.exec(html)) !== null) {
-    const id = tm[1];
-    const txt = tm[2].trim();
-    const numMatch = txt.match(/^(\d+)\s+contribution/i);
-    tooltipCounts.set(id, numMatch ? Number(numMatch[1]) : 0);
-  }
-
-  const days = [];
-  const tdRegex = /<td[^>]*id="([^"]+)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d+)"[^>]*>/g;
-  let m;
-  while ((m = tdRegex.exec(html)) !== null) {
-    const [, id, date, levelStr] = m;
-    const level = Number(levelStr);
-    const count = tooltipCounts.has(id) ? tooltipCounts.get(id) : level * 2;
-    days.push({ date, count });
-  }
-  // Also handle reversed attribute order (data-date before id)
-  if (days.length === 0) {
-    const tdAlt = /<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*id="([^"]+)"[^>]*data-level="(\d+)"[^>]*>/g;
-    while ((m = tdAlt.exec(html)) !== null) {
-      const [, date, id, levelStr] = m;
-      const level = Number(levelStr);
-      const count = tooltipCounts.has(id) ? tooltipCounts.get(id) : level * 2;
-      days.push({ date, count });
-    }
-  }
-  days.sort((a, b) => a.date.localeCompare(b.date));
-  const total = days.reduce((acc, d) => acc + d.count, 0);
-  return { total, days };
+  return { days: parseContributionHtml(await res.text()) };
 }
 
 function buildSampleData() {
@@ -108,32 +75,7 @@ function buildSampleData() {
       i < 4 ? 5 : 0;
     days.push({ date, count: burst });
   }
-  const total = days.reduce((a, b) => a + b.count, 0);
-  return { total, days };
-}
-
-function computeStats(days, totalFromApi) {
-  let total = totalFromApi ?? 0;
-  let activeDays = 0;
-  let longestStreak = 0;
-  let curStreak = 0;
-  let peak = 0;
-
-  for (const d of days) {
-    if (d.count > 0) {
-      activeDays++;
-      curStreak++;
-      if (curStreak > longestStreak) longestStreak = curStreak;
-      if (d.count > peak) peak = d.count;
-    } else {
-      curStreak = 0;
-    }
-  }
-  if (!totalFromApi) {
-    total = days.reduce((a, b) => a + b.count, 0);
-  }
-  const latestDate = days.length > 0 ? days[days.length - 1].date : new Date().toISOString().slice(0, 10);
-  return { total, activeDays, longestStreak, peak, latestDate };
+  return { days };
 }
 
 function buildWaveformPaths(recentDays, vp) {
@@ -337,10 +279,10 @@ function renderSvg(mode, stats, recentDays) {
     <text x="43" y="27.5" font-family="${fontMono}" font-size="10.5" font-weight="700" fill="${t.pillText}">CH1</text>
 
     <text x="88" y="28" font-family="${fontSans}" font-size="13.5" font-weight="700" fill="${t.textPrimary}">贡献波形示波器</text>
-    <text x="196" y="28" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">·  近 120 天实时提交脉冲信号（sEMG 风格）</text>
+    <text x="196" y="28" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">·  近 ${recentDays.length} 天的 GitHub 每日贡献（sEMG 风格）</text>
 
     <rect x="708" y="13" width="130" height="22" rx="11" fill="${t.chipBg}" stroke="${t.chipBorder}" stroke-width="1"/>
-    <text x="773" y="27.5" text-anchor="middle" font-family="${fontSans}" font-size="10.5" font-weight="600" fill="${t.chipText}">每日自动同步 · 实时</text>
+    <text x="773" y="27.5" text-anchor="middle" font-family="${fontSans}" font-size="10.5" font-weight="600" fill="${t.chipText}">${USE_SAMPLE ? "示例数据" : "每日自动更新"}</text>
 
     <!-- Recessed Oscilloscope Screen -->
     <g clip-path="url(#osc-scr-clip-${mode})">
@@ -368,7 +310,7 @@ function renderSvg(mode, stats, recentDays) {
     <!-- Bottom Telemetry Readout Strip -->
     <g transform="translate(26, 174)">
       <circle cx="4" cy="-4" r="3" fill="${t.a1}"/>
-      <text x="14" y="0" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">年度提交<tspan dx="8" font-family="${fontMono}" font-size="13" font-weight="700" fill="${t.textPrimary}">${stats.total}</tspan></text>
+      <text x="14" y="0" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">近一年贡献<tspan dx="8" font-family="${fontMono}" font-size="13" font-weight="700" fill="${t.textPrimary}">${stats.total}</tspan></text>
 
       <circle cx="154" cy="-4" r="3" fill="${t.a2}"/>
       <text x="164" y="0" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">活跃天数<tspan dx="8" font-family="${fontMono}" font-size="13" font-weight="700" fill="${t.textPrimary}">${stats.activeDays}</tspan><tspan dx="3" font-size="11" fill="${t.textMuted}">天</tspan></text>
@@ -379,7 +321,7 @@ function renderSvg(mode, stats, recentDays) {
       <circle cx="478" cy="-4" r="3" fill="${t.a1}"/>
       <text x="488" y="0" font-family="${fontSans}" font-size="11.5" fill="${t.textMuted}">单日峰值<tspan dx="8" font-family="${fontMono}" font-size="13" font-weight="700" fill="${t.textPrimary}">${stats.peak}</tspan><tspan dx="3" font-size="11" fill="${t.textMuted}">次</tspan></text>
 
-      <text x="812" y="0" text-anchor="end" font-family="${fontSans}" font-size="10.5" fill="${t.textMuted}">更新于 <tspan font-family="${fontMono}">${stats.latestDate}</tspan></text>
+      <text x="812" y="0" text-anchor="end" font-family="${fontSans}" font-size="10.5" fill="${t.textMuted}">数据截至 <tspan font-family="${fontMono}">${stats.latestDate}</tspan></text>
     </g>
   </g>
 
@@ -395,10 +337,6 @@ async function main() {
     data = await fetchViaGraphQL(USER, TOKEN);
   } else {
     data = await fetchViaPublicHtml(USER);
-  }
-
-  if (!data.days || data.days.length === 0) {
-    throw new Error("No contribution days returned.");
   }
 
   const stats = computeStats(data.days, data.total);
