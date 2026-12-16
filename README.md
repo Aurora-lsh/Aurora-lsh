@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Aurora-lsh/ros2-vlm-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ros2-vlm-cn-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-ros2-vlm-cn-light.svg"><img alt="ros2-vlm-robot — 基于 ROS 2 与 VLM 的具身移动机器人" src="./assets/card-ros2-vlm-cn-dark.svg" width="100%"></picture></a>
+  <a href="https://github.com/Aurora-lsh/ros2-vlm-robot"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ros2-vlm-showcase-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-ros2-vlm-showcase-light.svg"><img alt="ros2-vlm-robot — 基于 ROS 2 与 VLM 的具身移动机器人" src="./assets/card-ros2-vlm-showcase-dark.svg" width="100%"></picture></a>
 </p>
 
 <p align="center">
